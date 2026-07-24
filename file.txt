@@ -1,2 +1,1 @@
-Hello Git
-Feature work
+change from branch2
